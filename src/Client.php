@@ -10,7 +10,7 @@ use RuntimeException;
 /** Synchronous, server-side GeoVerio API client. */
 final class Client
 {
-    public const VERSION = '0.1.0';
+    public const VERSION = '0.1.1';
 
     private readonly Closure $send;
     private readonly string $key;

@@ -1,10 +1,10 @@
-# GeoVerio for PHP · 0.1.0
+# GeoVerio for PHP · 0.1.1
 
 Use PHP 8.1+ with cURL and JSON. To install directly from GitHub once the tag is available, run the following from your Composer application.
 
 ```sh
 composer config repositories.geoverio vcs https://github.com/GeoVerio/geoverio-php.git
-composer require geoverio/geoverio-php:0.1.0
+composer require geoverio/geoverio-php:0.1.1
 ```
 
 ## Four operations
@@ -30,4 +30,4 @@ Invalid inputs can raise `InvalidArgumentException`. HTTP and transport failures
 
 Run `php tests/client.php` for an offline fixture suite. The optional second constructor argument is a transport closure receiving the URL and header array. Return an array containing the HTTP status and raw response body. Only use a trusted transport because it receives the authorization header.
 
-No open-source license has been assigned to this release.
+Licensed under [MIT](LICENSE).
